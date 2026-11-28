@@ -1,0 +1,1 @@
+{"data_type": "uint32", "mesh": "mesh", "num_channels": 1, "scales": [{"chunk_sizes": [[32, 32, 32]], "encoding": "raw", "key": "800_800_840", "resolution": [800, 800, 840], "size": [140, 145, 91], "voxel_offset": [160, 120, 19]}], "type": "segmentation", "segment_properties": "segment_properties"}
